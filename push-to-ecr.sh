@@ -7,7 +7,7 @@ set -e
 # cd Training-Onboarding
 
 # AWS Configuration
-ACCOUNT_ID="107588323949"
+ACCOUNT_ID="871469328841"
 REGION="us-east-1"
 REPOSITORY_NAME="training-app"
 IMAGE_TAG="1.0"

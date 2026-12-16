@@ -15,7 +15,7 @@ spec:
       containers:
         - name: training-app
           # Replace ACCOUNT_ID with your AWS account ID before applying.
-          image: ACCOUNT_ID.dkr.ecr.us-east-1.amazonaws.com/training-app:1.0
+          image: 871469328841.dkr.ecr.us-east-1.amazonaws.com/training-app:1.0
           ports:
             - containerPort: 5000
           livenessProbe:
